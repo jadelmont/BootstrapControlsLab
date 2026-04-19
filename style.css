@@ -1,0 +1,14 @@
+.button-area .btn {
+    width: 150px;
+}
+
+/* For a little personalization */
+body {
+    background-color: #f5f5f5;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
